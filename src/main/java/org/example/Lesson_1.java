@@ -3,115 +3,105 @@ package org.example;
 import java.util.Arrays;
 
 public class Lesson_1 {
+
     public static void main(String[] args) {
         printThreeWords();
         checkSumSign();
         printColor();
         compareNumbers();
-        taskFive();
-        method6();
-        isNegative();
-        printstring();
-        leapYear();
+        taskFive(3, 5);
+        method6(-1);
+        isNegative(-1);
+        printString("Привет", 4);
+        leapYear(2001);
         method10();
         method11();
         method12();
         method13();
-        method14();
+        method14(3, 5);
     }
 
-    public static void printThreeWords(String[] args) {
+    public static void printThreeWords() {
         System.out.println("Orange");
         System.out.println("Banana");
         System.out.println("Apple");
-
     }
 
-    public static void checkSumSign(String[] args) {
+    public static void checkSumSign() {
         int a = 3;
         int b = 2;
         int sum = a + b;
-        if (sum >=0) {
+        if (sum >= 0) {
             System.out.println("Сумма положительная");
-        }else{
+        } else {
             System.out.println("Сумма отрицательная");
         }
-
     }
 
-    public static void printColor(String[] args) {
+    public static void printColor() {
         int value = 25;
         if (value <= 0) {
             System.out.println("Красный");
-        }else if (value <=100) {
+        } else if (value <= 100) {
             System.out.println("Желтый");
-        }else{
+        } else {
             System.out.println("Зеленый");
         }
-
     }
 
-    public static void compareNumbers(String[] args) {
+    public static void compareNumbers() {
         int a = 5;
         int b = 3;
         if (a >= b) {
             System.out.println("a >= b");
-        }else{
+        } else {
             System.out.println("a < b");
         }
-
     }
 
-    public static void taskFive(int s, int m) {
+    public static boolean taskFive(int s, int m) {
         int sum = s + m;
         return sum >= 10 && sum <= 20;
-
     }
 
     public static void method6(int d) {
-        if d (>= 0){
+        if (d >= 0) {
             System.out.println("Число положительное");
-        }else{
+        } else {
             System.out.println("Число отрицательное");
         }
-
     }
 
     public static boolean isNegative(int number) {
         return number < 0;
-
     }
 
-    public static void printstring(String text, int a) {
-        for (int = 0, int < a, int ++) {
+    public static void printString(String text, int a) {
+        for (int i = 0; i < a; i++) {
             System.out.println(text);
         }
     }
 
     public static boolean leapYear(int year) {
-        return year %100! = 0 && year %4 == 0 || year %400 == 0;
-
+        return year % 100 != 0 && year % 4 == 0 || year % 400 == 0;
     }
 
-    public static void method10(String[] args) {
-        int [] array = {1, 0, 1, 0, 0};
-        for (int i = 0; i < args.length; i++) {
-            array [i] = (array[i] > 0) ? 0 : 1;
+    public static void method10() {
+        int[] array = {1, 0, 1, 0, 0};
+        for (int i = 0; i < array.length; i++) {
+            array[i] = (array[i] > 0) ? 0 : 1;
         }
         System.out.println(Arrays.toString(array));
-
     }
 
     public static void method11() {
-        int [] array = new int [100];
+        int[] array = new int[100];
         for (int i = 0; i < array.length; i++) {
             array[i] = i + 1;
         }
         for (int value : array) {
             System.out.println(value + " ");
-
         }
-
     }
 
     public static void method12() {
@@ -119,7 +109,6 @@ public class Lesson_1 {
         for (int i = 0; i < s.length; i++) {
             if (s[i] < 6) {
                 s[i] = s[i] * 2;
-            } else {
             }
         }
         System.out.println(Arrays.toString(s));
@@ -135,15 +124,13 @@ public class Lesson_1 {
         for (int[] row : matrix) {
             System.out.println(Arrays.toString(row));
         }
-
     }
 
-    public static int [] method14(int len, int initialValue) {
-        int [] arr = new int [len];
+    public static int[] method14(int len, int initialValue) {
+        int[] arr = new int[len];
         for (int i = 0; i < arr.length; i++) {
-            arr [i] = initialValue;
+            arr[i] = initialValue;
         }
         return arr;
-
     }
 }
